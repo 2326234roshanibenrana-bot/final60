@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Course: BBA Computer
+=======
+Course: MCA
+>>>>>>> feature-course
