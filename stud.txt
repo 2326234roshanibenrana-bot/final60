@@ -1,1 +1,1 @@
-course : BCA
+course : BCOM
